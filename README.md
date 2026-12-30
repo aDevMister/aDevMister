@@ -1,6 +1,6 @@
 ## AbdulQudus Ajape — Frontend Engineer & AI Prompt Engineer
 
-Frontend Engineer and AI Prompt Engineer with **3+ years** building responsive production web applications in JavaScript, React, Next.js and TypeScript, working remotely worldwide. I build SaaS dashboards, e-commerce storefronts, fintech interfaces, AI products, developer tools, landing pages, marketing sites and admin dashboards, with a focus on clean architecture, responsive web design, API integration, web performance, accessibility and SEO.
+Frontend Engineer and AI Prompt Engineer with **4+ years of experience since 2022** building responsive production web applications in JavaScript, React, Next.js and TypeScript, working remotely worldwide. I build SaaS dashboards, e-commerce storefronts, fintech interfaces, AI products, developer tools, landing pages, marketing sites and admin dashboards, with a focus on clean architecture, responsive web design, API integration, web performance, accessibility and SEO.
 
 **[Portfolio](https://abdulqudusajape.vercel.app/)** · **[Resume](https://abdulqudusajape.vercel.app/abdulqudus-ajape-resume.pdf)** · **[LinkedIn](https://www.linkedin.com/in/abdulqudusajape/)** · abdulqudusajape05@gmail.com
 
@@ -24,4 +24,4 @@ Front-end development · responsive web design · React and Next.js development 
 
 JavaScript · TypeScript · React · Next.js · Tailwind CSS · HTML5 · CSS3 · REST APIs · Supabase · PostgreSQL · Node.js · Git · GitHub · Vercel · Figma
 
-Open to remote Frontend Engineer, React Developer, JavaScript Developer and AI Prompt Engineer roles, plus freelance and contract front-end work worldwide.
+Open to remote Frontend Engineer, React Developer, JavaScript Developer and AI Prompt Engineer roles.
